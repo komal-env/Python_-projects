@@ -1,0 +1,39 @@
+# PROJECT 4: STUDENT MANAGEMENT SYSTEM
+
+## Introduction
+The Student Management System is a Python-based project developed using file handling and match-case statements.
+
+It allows users to enter student details, save them permanently in a text file, and retrieve the saved information whenever required.
+
+## Features
+1. Add Student – Enter and save student details.
+2. View All Students – Display all saved student records.
+3. Search Student – Search for a student using their Student ID.
+4. Exit – Close the application.
+
+## Technologies Used
+- Python
+- File Handling
+- Match-Case Statements
+- Loops and Conditional Statements
+- Lists and Strings
+
+## File Handling Concepts Used
+- open()
+- read()
+- readlines()
+- write()
+- Append Mode (a)
+- Read Mode (r)
+
+## How to Run
+1. Install Python on your computer.
+2. Open the project folder in VS Code.
+3. Run project4.py.
+4. Select an option from the displayed menu.
+
+## Data Storage
+All student records are stored permanently in a text file named students.txt.
+
+## Conclusion
+This project demonstrates how Python file handling can be used to create a simple student record management system. It helps users store, retrieve, and search student information.
