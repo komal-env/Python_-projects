@@ -1,0 +1,31 @@
+# Project - 6
+# Project Name: Personal Expense Tracker
+
+## Description:
+Personal Expense Tracker is a Python-based project that helps users manage their daily expenses. Users can add, view, search, and delete expenses and calculate their total spending.
+
+## Objective:
+To understand the practical use of Python programming concepts and file handling.
+
+## Concepts Used:
+1. Variables and Data Types
+2. Loops (while and for)
+3. Conditional Statements (if-else)
+4. Match-Case
+5. Functions
+6. File Handling (read, write, append)
+7. Exception Handling (try-except)
+8. Lists and String Methods
+
+## Features:
+1. Add new expenses with amount, category, and description.
+2. View all recorded expenses.
+3. Search expenses by category.
+4. Delete a selected expense.
+5. Calculate total expenses.
+
+## Working:
+The program displays a menu from which users can select different operations. Expense records are stored in a text file using file handling. Users can retrieve, search, delete, and calculate expenses whenever required.
+
+## Conclusion:
+This project provides practical experience with Python functions, control statements, and file handling. It demonstrates how text files can be used to store and manage data.
