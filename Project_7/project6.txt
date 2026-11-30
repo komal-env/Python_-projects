@@ -1,0 +1,32 @@
+# Project Name: Dataset Manager & Analyzer
+
+## Description
+Dataset Manager & Analyzer is a Python-based project used to manage and analyze student records stored in CSV files. It allows users to add, view, search, update, and delete student information. It can also calculate basic statistics and export the analysis results into a JSON file.
+
+## Objective
+The main objective of this project is to understand Python File Handling and learn how to manage, process, and analyze structured datasets.
+
+## Concepts Used
+- Python Functions
+- Loops and Conditional Statements
+- Lists and Dictionaries
+- CSV File Handling
+- JSON File Handling
+- OS Module
+- Exception Handling
+
+## Features
+1. View all student records.
+2. Search students using their ID.
+3. Add new student records.
+4. Update existing student information.
+5. Delete student records.
+6. Calculate average, highest, and lowest marks.
+7. Export analysis results into JSON.
+8. Display dataset information such as total records and file size.
+
+## Working
+The program stores student information in a CSV file. Users can manage records through a menu-driven interface. It reads and processes the dataset, calculates statistics, and saves the analysis results in JSON format.
+
+## Conclusion
+This project provides practical experience with Python File Handling, data management, and basic data analysis. It also builds a foundation for future learning in Data Science and Artificial Intelligence.
