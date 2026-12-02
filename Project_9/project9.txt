@@ -1,0 +1,99 @@
+BANK ACCOUNT MANAGEMENT SYSTEM
+
+1. PROJECT OVERVIEW
+-------------------
+
+The Bank Account Management System is a beginner-level Python project developed using Object-Oriented Programming (OOP).
+
+The main purpose of this project is to manage basic banking operations such as checking account balance, depositing money, withdrawing money and changing the account PIN.
+
+This project mainly focuses on the concept of ENCAPSULATION, which helps protect sensitive data by restricting direct access to class attributes and providing controlled access through methods.
+
+
+2. FEATURES
+-----------
+
+1. Check Account Balance
+2. Deposit Money
+3. Withdraw Money
+4. Change Account PIN
+5. Display Account Details
+6. Exit the Program
+
+3. CONCEPTS USED
+----------------
+
+The following Python concepts are used in this project:
+
+1. Class and Object
+   - Created a BankAccount class.
+   - Created an object to perform banking operations.
+
+2. Constructor (__init__)
+   - Used to initialize account holder name, PIN and balance.
+
+3. Encapsulation
+   - Used to combine data and methods inside a class.
+   - Protects sensitive account information.
+
+4. Private Attributes
+   - Used double underscores to declare private attributes:
+     __account_holder
+     __pin
+     __balance
+
+5. Name Mangling
+   - Python internally changes the names of attributes
+     beginning with double underscores.
+
+6. Instance Methods
+   - Created methods to perform different banking operations.
+
+7. Getter Method
+   - get_balance() is used to access the private balance
+     after PIN verification.
+
+8. Controlled Attribute Modification
+   - deposit(), withdraw() and set_pin() modify private
+     attributes through public methods.
+
+9. Conditional Statements
+   - Used if-elif-else to validate PIN, balance and menu choices.
+
+10. Loops
+    - Used while loop to keep the menu running until
+      the user chooses Exit.
+
+11. User Input and Output
+    - Used input() and print() to interact with the user.
+
+4. TECHNOLOGIES USED
+--------------------
+
+- Programming Language: Python
+- IDE: Visual Studio Code
+- Concepts: Python OOP and Encapsulation
+
+5. LEARNING OUTCOMES
+--------------------
+
+- Understanding Encapsulation in Python.
+- Learning how to use private attributes.
+- Understanding name mangling.
+- Implementing getter methods.
+- Learning controlled access and modification of data.
+- Understanding how classes and objects work in Python.
+
+6. CONCLUSION
+-------------
+
+This project demonstrates the practical implementation
+of Encapsulation in Python.
+
+It helps understand how sensitive data can be protected
+and accessed through controlled methods instead of
+directly modifying object attributes.
+
+============================================
+             END OF PROJECT
+============================================
