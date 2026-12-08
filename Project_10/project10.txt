@@ -1,0 +1,32 @@
+SMART TRANSPORT MANAGEMENT SYSTEM
+
+ABOUT THE PROJECT:
+The Smart Transport Management System is a Python-based project developed using Object-Oriented Programming. It manages different types of vehicles such as cars, bikes, buses, electric cars and smart vehicles.
+
+OBJECTIVE:
+The main objective of this project is to understand and implement different types of inheritance in Python.
+
+CONCEPTS USED:
+1. Single Inheritance
+2. Multiple Inheritance
+3. Multilevel Inheritance
+4. Hierarchical Inheritance
+5. Hybrid Inheritance
+6. super() Function
+7. Constructor Inheritance
+8. Method Overriding
+
+FEATURES:
+- Add different types of vehicles.
+- Display all vehicle details.
+- Calculate rental costs.
+- Store vehicle information during program execution.
+
+TECHNOLOGY USED:
+Python 3
+
+LEARNING OUTCOME:
+This project helped me understand how inheritance works in Python, how child classes inherit properties and methods from parent classes, and how inheritance promotes code reusability.
+
+PROJECT TYPE:
+Python OOP – Inheritance
