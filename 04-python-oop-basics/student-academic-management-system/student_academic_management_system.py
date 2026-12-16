@@ -88,7 +88,7 @@ class Student:
 # STUDENT RECORDS
 # ==========================================
 
-Students = []
+students = []
 FILE_NAME = "students.json"
 
 
@@ -135,7 +135,7 @@ def save_students():
 
     data = []
 
-    for student in Students:
+    for student in students:
         data.append({
             "name": student.name,
             "roll_no": student.roll_no,
@@ -163,7 +163,7 @@ def load_students():
                     item["marks"]
                 )
 
-                Students.append(student)
+                students.append(student)
 
         print("Student records loaded successfully!")
 
@@ -191,7 +191,7 @@ def add_student():
     roll_no = get_integer("Enter roll number: ")
 
     # Check duplicate roll number
-    for student in Students:
+    for student in students:
         if student.roll_no == roll_no:
             print("This roll number already exists!")
             return
@@ -214,7 +214,7 @@ def add_student():
         name, roll_no, branch, semester, marks
     )
 
-    Students.append(new_student)
+    students.append(new_student)
 
     save_students()
 
@@ -227,13 +227,13 @@ def add_student():
 
 def display_all_students():
 
-    if not Students:
+    if not students:
         print("No student records available!")
         return
 
     print("\n========== ALL STUDENTS ==========")
 
-    for student in Students:
+    for student in students:
         student.display_details()
 
 
@@ -243,13 +243,13 @@ def display_all_students():
 
 def search_student():
 
-    sroll_no = get_integer("Enter roll number to search: ")
+    search_roll_no = get_integer("Enter roll number to search: ")
 
     found = False
 
-    for student in Students:
+    for student in students:
 
-        if student.roll_no == sroll_no:
+        if student.roll_no == search_roll_no:
             student.display_details()
             found = True
             break
@@ -264,13 +264,13 @@ def search_student():
 
 def update_student():
 
-    sroll_no = get_integer("Enter roll number to update: ")
+    search_roll_no = get_integer("Enter roll number to update: ")
 
     found = False
 
-    for student in Students:
+    for student in students:
 
-        if student.roll_no == sroll_no:
+        if student.roll_no == search_roll_no:
 
             print("\nEnter updated student details:")
 
@@ -307,13 +307,13 @@ def update_student():
 
 def delete_student():
 
-    sroll_no = get_integer("Enter roll number to delete: ")
+    search_roll_no = get_integer("Enter roll number to delete: ")
 
-    for student in Students:
+    for student in students:
 
-        if student.roll_no == sroll_no:
+        if student.roll_no == search_roll_no:
 
-            Students.remove(student)
+            students.remove(student)
 
             save_students()
 
@@ -329,11 +329,11 @@ def delete_student():
 
 def student_result():
 
-    sroll_no = get_integer("Enter roll number: ")
+    search_roll_no = get_integer("Enter roll number: ")
 
-    for student in Students:
+    for student in students:
 
-        if student.roll_no == sroll_no:
+        if student.roll_no == search_roll_no:
             student.display_result()
             return
 
@@ -398,14 +398,14 @@ def main():
             delete_student()
 
         elif choice == "7":
-            total = Student.get_total_students(Students)
+            total = Student.get_total_students(students)
             print(f"Total registered students: {total}")
 
         elif choice == "8":
             change_college_name()
 
         elif choice == "9":
-            print("Thank you for using Student Management System!")
+            print("Thank you for using Student Academic Management System!")
             break
 
         else:

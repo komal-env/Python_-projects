@@ -72,4 +72,10 @@ Through this project, I practised:
 - Implementing input validation and exception handling.
 - Building a complete menu-driven Python application.
 
+## How to Run
+
+```bash
+python student_academic_management_system.py
+```
+
 
